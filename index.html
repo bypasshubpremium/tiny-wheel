@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#1d55a5">
+  <title>Tiny Wheel</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Tiny Wheel</h1>
+    <p id="sign" role="status"></p>
+
+    <svg viewBox="-118 -126 236 272" aria-hidden="true">
+      <path class="stand" d="M-10 60L-30 134H-52V144H52V134H30L10 60Z"/>
+      <circle class="edge" r="105"/>
+      <circle class="rim" r="105"/>
+      <g id="disc"></g>
+      <circle class="hub" r="14"/>
+      <circle class="nail" r="3.5"/>
+      <path id="pointer" d="M-10 -121H10L0 -91Z"/>
+    </svg>
+
+    <button type="button" id="spin">Spin</button>
+
+    <div class="setup">
+      <label for="list">Options, one per line</label>
+      <textarea id="list" rows="8" spellcheck="false" autocomplete="off" placeholder="Pizza&#10;Sushi&#10;Tacos"></textarea>
+      <p id="note" role="status"></p>
+      <button type="button" id="copy">Copy link to this wheel</button>
+      <p>The link holds your list, so whoever opens it gets the same wheel.</p>
+    </div>
+  </main>
+</body>
+</html>
